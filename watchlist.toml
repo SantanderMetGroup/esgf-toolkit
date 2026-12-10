@@ -60,3 +60,17 @@ collection = "CMIP7"
 [watch.variables]
 tas = "mon"
 psl = "6hr"
+
+[[watch]]
+name = "CMIP7 Atlas"
+description = "Variables for the Atlas"
+collection = "CMIP7"
+"Activity ID" = "CMIP", "experiment IDs" = "historical", "esm-hist"
+"Activity ID" = "ScenarioMIP", "experiment IDs" = all
+
+[watch.variables]
+tas = "mon"
+tasmax = "mon"
+tasmin = "mon"
+pr = "mon"
+
